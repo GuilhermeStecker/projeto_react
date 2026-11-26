@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f2f9;
+  color: #333;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+}
+
+.todo-card {
+  background: white;
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #6256df;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #888;
+  margin-bottom: 30px;
+}
+
+.progresso {
+  background: #f6f5ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.progresso-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.progresso-info strong {
+  color: #6256df;
+  font-size: 20px;
+}
+
+.barra {
+  height: 10px;
+  background: #dedcf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.barra-preenchida {
+  height: 100%;
+  background: #7063ed;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.progresso p {
+  color: #888;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.formulario input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.formulario input:focus {
+  border-color: #7063ed;
+}
+
+.formulario button {
+  background: #7063ed;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background: #584bd0;
+}
+
+h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #fafaff;
+  border: 1px solid #eee;
+  border-radius: 9px;
+}
+
+.tarefa span {
+  flex: 1;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.tarefa input {
+  accent-color: #7063ed;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.concluida {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.excluir {
+  background: #fff0f0;
+  color: #e05252;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.excluir:hover {
+  background: #ffdddd;
+}
+
+.vazio {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+  .todo-card {
+    padding: 22px;
+  }
+
+  .formulario {
+    flex-wrap: wrap;
+  }
+
+  .formulario button {
+    width: 100%;
+  }
+}
